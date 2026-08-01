@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @blancberger
-- 👀 I’m interested in Music,Guitar Luthiery/Woodworking,Motorbikes,Biology,Basketball,Martial Arts and many others
+- 👀 I’m interested in Music, Guitar Luthiery ,Woodworking, Motorbikes, Biology, Basketball, Martial Arts and more
 - 🌱 I’m currently learning SQL,Java,Python,Html_Css_Javascript
 - 💞️ I’m looking to collaborate on something interesting
 - 📫 How to reach me (impossible)

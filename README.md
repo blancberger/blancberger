@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @blancberger
 - 👀 I’m interested in Music,Guitar Luthiery,Woodworking,Motorbikes,Biology,Basketball,Martial Arts and more
-- 🌱 I’m currently learning SQL,Java,Python,HTML,CSS,JavaScript
+- 🌱 I’m currently learning Rust,SQL,Java,Python,HTML,CSS,JavaScript
 - 💞️ I’m looking to collaborate on something interesting
 - 📫 How to reach me (impossible)
 - 😄 Pronouns: ...
